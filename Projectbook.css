@@ -445,73 +445,47 @@ body{
     }
 }
 /*---------------------------------------*/
-.contact {
-    background-color: var(--clr-grey-2);
-}
-.contact-form,
-.contact-info {
-    margin: 1rem 0;
-}
-.contact-title {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    font-weight: 500;
-    margin-bottom: -0.05rem;
-}
-.contact-text {
-    color: var(--clr-grey-1);
-}
 
-.contact-title svg {
-    fill: var(--clr-grey-1);
+.contact{
+background-color: rgb(182, 177, 177);
+height: 500px;
+  
 }
-.contact-item {
-    margin-bottom: 1.25rem;
+.touch{
+    padding-left: 150px;
+    padding-top: 30px;
+    float: left;
+    width: 50%;
+    height: 400px;
+    
 }
-.contact-form {
-    background-color: var(--clr-white);
-    padding: 1.3rem;
-    max-width: 35rem;
-    box-shadow: 0 5px 15px rgba(0, 0, 0,0.1);
-    border-radius: 5px;
+.input{
+    float: right;
+   padding-top: 50px;
+   text-align:center;
+   font-size: 20px;
+  
 }
-.contact-form h3 {
-    font-family: var(--ff-design);
-    color: var(--clr-primary);
-    font-size: 1.75rem;
+.inputs{
+   
+padding-top: 80px;
+text-align: center;
+padding-right: 130px;
+}
+.kavin {
+    background-color: rgb(214, 236, 229);
+    height: 10px;
+    width: 400px;
+border-radius: 3px;
+    height: 40px;
+    border-color: blueviolet;
+   
+}
+.button {
+    width: 100px;
+    height: 30px;
+    border-radius: 50px;
+    color: rgb(174, 20, 20);
+    background-color: black;
     text-align: center;
-}
-.form-group {
-    height: 35px;
-    margin-bottom: 20px;
-}
-.form-control {
-    width: 100%;
-    height: 100%;
-    background: none;
-    border: 1px solid var(--clr-grey-2);
-    outline: none;
-    padding: 16px;
-    border-radius: 3px;
-    resize: none;
-    font-family: var(--ff-secondary);
-
-    position: absolute;
-    top: 0;
-    left: 0;
-}
-textarea.form-control{
-    height: 100px;
-
-}
-.form-lable {
-    position: absolute;
-    left: 7px;
-    top: 7px;
-    color: var(--clr-grey-2);
-    background-color: red;
-    padding: 0 6px;
-    font-size: 14px;
-    transition: var(--transition);
 }
